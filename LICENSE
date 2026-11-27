@@ -1,4 +1,6 @@
 SPDX-License-Identifier: MIT
+<!-- License for the news-26-b126-numbers entry: code (gen.py, main.py) and
+     the rendered front page (entry.png) are released under the MIT terms below. -->
 
 MIT License
 
@@ -21,3 +23,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+<!-- News facts summarised in the entry remain the property of their sources
+     (Reuters, AP, BBC, CNN, Xinhua, NPR, ONS, UKMTO, FCC, KCNA); only the
+     original code and the original rendered layout are licensed here. -->
